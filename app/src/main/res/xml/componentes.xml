@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<componentes>
+    <componente nombre="Componente 1" descripcion="Este es el primer componente programado." />
+    <componente nombre="Componente 2" descripcion="Este es el segundo componente programado." />
+    <componente nombre="Componente 3" descripcion="Este es el tercer componente programado." />
+</componentes>
+
